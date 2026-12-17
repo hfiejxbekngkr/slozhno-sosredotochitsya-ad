@@ -4,7 +4,7 @@
 
 Адаптивный лонгрид о том, почему людям так трудно сконцентрироваться и что с этим делать. Страница сверстана по макету в Figma и поддерживает две цветовые темы.
 
-**Сайт на GitHub Pages:** https://nikfic-dotcom.github.io/slozhno-sosredotochitsya-ad/
+**Сайт на GitHub Pages:** https://hfiejxbekngkr.github.io/slozhno-sosredotochitsya-ad/
 
 ## Содержание страницы
 
@@ -80,5 +80,5 @@
 Склонируйте репозиторий и откройте `index.html` в браузере:
 
 ```bash
-git clone https://github.com/nikfic-dotcom/slozhno-sosredotochitsya-ad.git
+git clone https://github.com/hfiejxbekngkr/slozhno-sosredotochitsya-ad.git
 ```
